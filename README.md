@@ -18,7 +18,7 @@ _For the students of FTI, with the timetable from the PDF of the faculty_
 
 <p align="center">
   <a href="https://github.com/Stiven-Gjekaj/polytechnium/actions/workflows/ci.yml"><img src="https://github.com/Stiven-Gjekaj/polytechnium/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
-  <img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT License"/>
+  <img src="https://img.shields.io/badge/license-CC_BY--NC_4.0-black?style=flat-square" alt="CC BY-NC 4.0 License"/>
 </p>
 
 </div>
@@ -175,5 +175,5 @@ has an Albanian text.
 
 ## License
 
-MIT. See [LICENSE](LICENSE). Karla is under the SIL Open Font License, in
+CC BY-NC 4.0. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE). Karla is under the SIL Open Font License, in
 [licenses/](licenses/Karla-OFL.txt).
