@@ -57,7 +57,7 @@
 "Start" = "Fillimi";
 "Support the project on Ko-fi" = "Mbështet projektin në Ko-fi";
 "The classes of this group take the place of your classes, also of the classes that you changed." = "Orët e këtij grupi zënë vendin e orëve të tua, edhe të atyre që ke ndryshuar.";
-"The code is under the MIT License. Karla, the font of the app, is under the SIL Open Font License, Version 1.1." = "Kodi është nën licencën MIT. Karla, shkronjat e aplikacionit, janë nën SIL Open Font License, Version 1.1.";
+"The code is under the CC BY-NC 4.0 licence. Karla, the font of the app, is under the SIL Open Font License, Version 1.1." = "Kodi është nën licencën CC BY-NC 4.0. Karla, shkronjat e aplikacionit, janë nën SIL Open Font License, Version 1.1.";
 "The data file cannot be read: %@" = "Skedari i të dhënave nuk mund të lexohet: %@";
 "The data file cannot be written: %@" = "Skedari i të dhënave nuk mund të shkruhet: %@";
 "The timetable writes tek for the odd weeks and cift for the even weeks. Choose the kind of this week, and the app counts the next weeks." = "Orari shkruan tek për javët tek dhe çift për javët çift. Zgjidh llojin e kësaj jave dhe aplikacioni numëron javët e tjera.";

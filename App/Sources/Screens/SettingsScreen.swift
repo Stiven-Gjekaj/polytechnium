@@ -80,7 +80,7 @@ struct SettingsScreen: View {
                     Text(tr("Polytechnium is for the students of the Polytechnic University of Tirana. It is not an app of the university. Your data stays on this device. The app asks GitHub for the newest version."))
                 }
                 Section(tr("Licenses")) {
-                    Text(tr("The code is under the MIT License. Karla, the font of the app, is under the SIL Open Font License, Version 1.1."))
+                    Text(tr("The code is under the CC BY-NC 4.0 licence. Karla, the font of the app, is under the SIL Open Font License, Version 1.1."))
                         .foregroundStyle(Palette.textSecondary)
                     Button(showFontLicense ? tr("Hide the font license") : tr("Show the font license")) {
                         showFontLicense.toggle()
